@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,#160d20,#3b1835,#801f50);
+  color: white;
+  font-family: Georgia, serif;
+  text-align: center;
+  overflow: hidden;
+}
+.container { padding: 25px; }
+h1 { color: #ff9acb; font-size: 35px; }
+.photo {
+  width: 230px;
+  height: 290px;
+  object-fit: cover;
+  border: 5px solid white;
+  border-radius: 18px;
+  box-shadow: 0 0 30px #ff69b4;
+}
+.message { font-size: 30px; color: #ffacd5; }
+p { color: #f5d8e8; }
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 6s linear infinite;
+}
+@keyframes float {
+  to { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Happy Birthday ❤️</h1>
+  <img src="photo.jpg" class="photo" alt="A special memory">
+  <h2 class="message">I Love You ❤️</h2>
+  <p>You are someone special ✨</p>
+  <p>Made with love ♡</p>
+</div>
+<script>
+for(let i=0;i<25;i++){
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="❤️";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDelay=Math.random()*6+"s";
+  h.style.fontSize=(15+Math.random()*20)+"px";
+  document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
